@@ -4,100 +4,108 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>HTML Tables and Forms</title>
+    <link rel="stylesheet" href="./index.css">
   </head>
   <body>
     <main>
-      <table>
-        <thead>
-          <tr>
-            <th>Soda pop</th>
-            <th>Total servings</th>
-            <th>Serving size</th>
-            <th>Calories per serving</th>
-            <th>Carbs per serving</th>
-            <th>Sugars per serving</th>
-            <th>Sodium per serving</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Coca Cola</td>
-            <td>1</td>
-            <td>12 fl oz (355 mL)</td>
-            <td>140</td>
-            <td>39 g</td>
-            <td>39 g</td>
-            <td>45 mg</td>
-          </tr>
-          <tr>
-            <td>Pepsi</td>
-            <td>1</td>
-            <td>12 fl oz (355 mL)</td>
-            <td>150</td>
-            <td>41 g</td>
-            <td>41 g</td>
-            <td>30 mg</td>
-          </tr>
-          <tr>
-            <td>Coca Cola Zero</td>
-            <td>1</td>
-            <td>12 fl oz (355 mL)</td>
-            <td>0</td>
-            <td>0 g</td>
-            <td>0 g</td>
-            <td>40 mg</td>
-          </tr>
-          <tr>
-            <td>Dr. Pepper</td>
-            <td>1</td>
-            <td>12 fl oz (355 mL)</td>
-            <td>150</td>
-            <td>40 g</td>
-            <td>39 g</td>
-            <td>55 mg</td>
-          </tr>
-          <tr>
-            <td>Mountain Dew</td>
-            <td>1</td>
-            <td>12 fl oz (355 mL)</td>
-            <td>170</td>
-            <td>46 g</td>
-            <td>46 g</td>
-            <td>60 mg</td>
-          </tr>
-        </tbody>
-      </table>
-      <form>
-        <fieldset>
-          <label for="sodaPopName">Soda pop</label>
-          <input type="text" name="sodaPopName" id="sodaPopName">
-        </fieldset>
-        <fieldset>
-          <label for="totalServings">Total servings</label>
-          <input type="text" name="totalServings" id="totalServings">
-        </fieldset>
-        <fieldset>
-          <label for="servingSize">Serving size</label>
-          <input type="text" name="servingSize" id="servingSize">
-        </fieldset>
-        <fieldset>
-          <label for="caloriesPerServing">Calories per serving</label>
-          <input type="text" name="caloriesPerServing" id="caloriesPerServing">
-        </fieldset>
-        <fieldset>
-          <label for="carbsPerServing">Carbs per serving</label>
-          <input type="text" name="carbsPerServing" id="carbsPerServing">
-        </fieldset>
-        <fieldset>
-          <label for="sugarsPerServing">Sugars per serving</label>
-          <input type="text" name="sugarsPerServing" id="sugarsPerServing">
-        </fieldset>
-        <fieldset>
-          <label for="sodiumPerServing">Sodium per serving</label>
-          <input type="text" name="sodiumPerServing" id="sodiumPerServing">
-        </fieldset>
-        <button type="submit">Add soda pop</button>
-      </form>
+      <h1>Soda Pop Nutrition Tracker</h1>
+      <section>
+        <h2>Nutrition Comparison</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Soda pop</th>
+              <th>Total servings</th>
+              <th>Serving size</th>
+              <th>Calories per serving</th>
+              <th>Carbs per serving</th>
+              <th>Sugars per serving</th>
+              <th>Sodium per serving</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Coca Cola</td>
+              <td>1</td>
+              <td>12 fl oz (355 mL)</td>
+              <td>140</td>
+              <td>39 g</td>
+              <td>39 g</td>
+              <td>45 mg</td>
+            </tr>
+            <tr>
+              <td>Pepsi</td>
+              <td>1</td>
+              <td>12 fl oz (355 mL)</td>
+              <td>150</td>
+              <td>41 g</td>
+              <td>41 g</td>
+              <td>30 mg</td>
+            </tr>
+            <tr>
+              <td>Coca Cola Zero</td>
+              <td>1</td>
+              <td>12 fl oz (355 mL)</td>
+              <td>0</td>
+              <td>0 g</td>
+              <td>0 g</td>
+              <td>40 mg</td>
+            </tr>
+            <tr>
+              <td>Dr. Pepper</td>
+              <td>1</td>
+              <td>12 fl oz (355 mL)</td>
+              <td>150</td>
+              <td>40 g</td>
+              <td>39 g</td>
+              <td>55 mg</td>
+            </tr>
+            <tr>
+              <td>Mountain Dew</td>
+              <td>1</td>
+              <td>12 fl oz (355 mL)</td>
+              <td>170</td>
+              <td>46 g</td>
+              <td>46 g</td>
+              <td>60 mg</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section>
+        <h2>Soda Pop Submission</h2>
+        <form>
+          <fieldset>
+            <label for="sodaPopName">Soda pop</label>
+            <input type="text" name="sodaPopName" id="sodaPopName">
+          </fieldset>
+          <fieldset>
+            <label for="totalServings">Total servings</label>
+            <input type="text" name="totalServings" id="totalServings">
+          </fieldset>
+          <fieldset>
+            <label for="servingSize">Serving size</label>
+            <input type="text" name="servingSize" id="servingSize">
+          </fieldset>
+          <fieldset>
+            <label for="caloriesPerServing">Calories per serving</label>
+            <input type="text" name="caloriesPerServing" id="caloriesPerServing">
+          </fieldset>
+          <fieldset>
+            <label for="carbsPerServing">Carbs per serving</label>
+            <input type="text" name="carbsPerServing" id="carbsPerServing">
+          </fieldset>
+          <fieldset>
+            <label for="sugarsPerServing">Sugars per serving</label>
+            <input type="text" name="sugarsPerServing" id="sugarsPerServing">
+          </fieldset>
+          <fieldset>
+            <label for="sodiumPerServing">Sodium per serving</label>
+            <input type="text" name="sodiumPerServing" id="sodiumPerServing">
+          </fieldset>
+          <button type="submit">Add soda pop</button>
+        </form>
+      </section>
     </main>
   </body>
 </html>
