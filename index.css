@@ -31,13 +31,13 @@ main {
 
 section {
     background-color: rgba(240, 249, 250, 0.85);
-    backdrop-filter: blur(8px);
     border: 2px solid rgba(255, 255, 255, 0.6);
     border-radius: 8px;
     color: #052c36;
     box-shadow: 5px 5px 10px #000000;
     padding: 12px;
     margin: 12px 0;
+    overflow-x: auto;
 }
 
 fieldset {
@@ -49,14 +49,13 @@ label, input {
     display: block;
     padding: 8px;
     margin: 6px auto;
-    min-width: 200px;
     width: 100%;
     max-width: 400px;
-    border: none;
 }
 
 input {
-    border-bottom: 1px inset #0b7285;
+    border: none;
+    border-bottom: 1px solid #0b7285;
 }
 
 input:focus {
